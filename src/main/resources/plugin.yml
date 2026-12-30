@@ -1,0 +1,8 @@
+name: DonateKits
+version: 1.0
+main: ru.reallyworld.donatekits.DonateKits
+api-version: '1.21'
+commands:
+  kit:
+    description: Открыть меню наборов или получить кит
+    aliases: [kits]
